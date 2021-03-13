@@ -1,4 +1,4 @@
-# Endpoints
+This is all available endpoints if everything deployed properly.
 
 service            | domain       | endpoint | desc
 ----               |------        |----|----
